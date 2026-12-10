@@ -1,0 +1,32 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "torch": "2.5.1+cu121",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "threads": 4,
+  "quantized_engine": "x86",
+  "prompt": "請用繁體中文說明為什麼回答法規問題時需要附上來源。",
+  "prompt_tokens": 50,
+  "new_tokens": 32,
+  "repeats": 3,
+  "fp32": {
+    "state_tensor_mib": 2273.75,
+    "median_seconds": 4.67635120000341,
+    "tokens_per_second": 6.842941992888957,
+    "seconds_each": [
+      4.67635120000341,
+      4.666420099994866,
+      5.706775900005596
+    ]
+  },
+  "dynamic_int8_linear": {
+    "state_tensor_mib": 1162.127254486084,
+    "median_seconds": 2.049432700005127,
+    "tokens_per_second": 15.614077007710447,
+    "seconds_each": [
+      2.049432700005127,
+      2.038143600017065,
+      2.0525342999899294
+    ]
+  }
+}
